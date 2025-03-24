@@ -2,5 +2,22 @@
 ## FRONTENDBOOTCAMP-13th
 🦁 사랑과 자유, 4팀 [사자] 입니다. 인생은 😎 미니처럼!💡 🦁 
 
-Welcome to the love-and-freedom wiki!
+<br><br>
+
+
+## 💡 팀원 소감
+### 🐻 최승균 🐻 
+
+
+### 🦊 길인환 🦊 
+
+
+### 🐛 김세영 🐛 
+
+
+### 🐰 김준성 🐰 
+ 
+
+### 🐣 정예빈 🐣 
+
 
